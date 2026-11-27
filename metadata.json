@@ -1,0 +1,6 @@
+{
+  "name": "Ship Water Monitoring",
+  "description": "Aplikasi Android native profesional untuk monitoring dan pengendalian pengisian air tangki kapal laut berbasis IoT (ESP32, MPS20N0040D, HX711, Firebase, dan REST/WebSocket lokal).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Ship Water Monitoring</string>
+    <string name="notification_channel_critical_name">Peringatan Kritis Tangki</string>
+    <string name="notification_channel_critical_desc">Notifikasi darurat saat level air tangki kapal mencapai batas kritis rendah atau luapan tinggi.</string>
+    <string name="notification_channel_system_name">Status Kontrol &amp; Pompa ESP32</string>
+    <string name="notification_channel_system_desc">Pemberitahuan otomatis pengoperasian pompa dan status koneksi ESP32.</string>
+</resources>
